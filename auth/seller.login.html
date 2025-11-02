@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seller Login - ModernMart</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</head>
+<body>
+    <div class="auth-container seller-auth">
+        <div class="auth-card">
+            <div class="auth-header">
+                <i class="fas fa-store seller-icon"></i>
+                <h2 id="auth-title">Welcome Back, Seller!</h2>
+                <p id="auth-subtitle">Access your store dashboard</p>
+            </div>
+
+            <div id="login-form" class="auth-form">
+                <div class="form-group">
+                    <label for="login-email">Email Address</label>
+                    <input type="email" id="login-email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" placeholder="Enter your password" required>
+                </div>
+                <button type="submit" class="btn btn-success btn-full" id="loginBtn">
+                    <span class="btn-text">Sign In</span>
+                    <span class="btn-loading">Signing In...</span>
+                </button>
+            </div>
+
+          
+            <div class="auth-toggle">
+                <p id="toggle-text">Don't have an account?</p>
+                <a href="../auth/seller.signup.html"><button id="toggle-mode" class="link-button seller-link">Sign up</button></a>
+            </div>
+
+            <div class="auth-back">
+                <a href="../index.html" class="btn btn-ghost">
+                    <i class="fas fa-arrow-left"></i>
+                    Back to Home
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="seller.login.js" type="module"></script>
+</body>
+</html>
